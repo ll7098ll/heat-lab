@@ -1,10 +1,62 @@
+<div align="center">
+
+![온기 실험실 · 열의 이동 3D Banner](./docs/assets/banner.svg)
+
 # 온기 실험실 · 열의 이동 3D
 
-초등학교 5학년 과학의 **전도·대류·복사**를 직접 조작하며 살펴보는 한국어 3D 웹 실험실입니다. 재료와 열원의 위치를 바꾸고, 온도 색과 입자의 움직임을 관찰한 뒤 탐구 노트로 기록할 수 있습니다.
+**초등 5학년 과학 「열의 이동(전도·대류·복사)」 인터랙티브 3D 가상 실험실**  
+*Interactive 3D Heat Transfer Virtual Lab — Conduction, Convection & Radiation*
 
-HTML·CSS·JavaScript와 Three.js로 구성했으며, 별도의 빌드나 npm 패키지 설치 없이 실행합니다. 배포된 사이트는 브라우저에서 바로 이용할 수 있습니다.
+![JavaScript](https://img.shields.io/badge/JavaScript-ESM_Zero_Build-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) ![Three.js](https://img.shields.io/badge/Three.js-3D_Physics_Lab-EA580C?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_5학년_과학-0D9488?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F97316?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F97316?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/heat-lab/)
 
-> 화면의 온도와 시간은 원리를 설명하는 교육용 모형 값입니다. 실제 측정이나 정밀한 열·유체 해석을 대신하지 않습니다.
+[🌐 라이브 데모](https://ll7098ll.github.io/heat-lab/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
+
+---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="전도 · 대류 · 복사 3대 열 이동 3D 실험" />
+      <strong>전도 · 대류 · 복사 3대 열 이동 3D 실험</strong><br/><br/>
+      금속·유리·나무 막대의 열전도, 물과 공기의 대류 순환, 복사열 전달을 한 화면에서 직접 조작하며 비교합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="연속 온도장 컬러맵 & 입자 트레이서" />
+      <strong>연속 온도장 컬러맵 & 입자 트레이서</strong><br/><br/>
+      온도 변화에 따른 정교한 열화상 색 변화와 대류 흐름 입자(Flow Tracers)를 3D로 직관적으로 관찰합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="교실 수업용 탐구 노트 & 교사용 가이드" />
+      <strong>교실 수업용 탐구 노트 & 교사용 가이드</strong><br/><br/>
+      학생이 가설·관찰 결과를 기록하는 내장 탐구 노트와 교과서 단원 연계 교사용 지도 문서를 제공합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="완전 정적 · 무로그인 교실 즉시 실행" />
+      <strong>완전 정적 · 무로그인 교실 즉시 실행</strong><br/><br/>
+      외부 API 키나 로그인 없이 태블릿·크롬북 브라우저에서 바로 열어 전체 학급 수업에 투입할 수 있습니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![온기 실험실 · 열의 이동 3D Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 화면 예시
 
