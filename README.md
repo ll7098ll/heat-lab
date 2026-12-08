@@ -9,7 +9,7 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ESM_Zero_Build-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) ![Three.js](https://img.shields.io/badge/Three.js-3D_Physics_Lab-EA580C?style=flat-square&logo=threedotjs&logoColor=white) ![Grade](https://img.shields.io/badge/Grade-초등_5학년_과학-0D9488?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F97316?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F97316?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/heat-lab/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/heat-lab/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/heat-lab/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#빠른-시작) · [📁 프로젝트 구조](#프로젝트-구조)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 화면 예시
 
@@ -70,7 +68,7 @@
 
 기존 프로젝트에서 촬영한 예시 화면입니다. 표시된 수치는 실험 조건과 진행 시간에 따라 달라집니다.
 
-## 주요 기능
+## 🧪 세부 실험 기능
 
 | 실험 | 바꿀 수 있는 조건 | 관찰할 내용 |
 | --- | --- | --- |
